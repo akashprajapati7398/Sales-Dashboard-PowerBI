@@ -1,0 +1,6 @@
+Employee,Department,Salary,Attrition
+E1,IT,50000,No
+E2,HR,42000,Yes
+E3,Sales,47000,No
+E4,IT,65000,No
+E5,Finance,55000,Yes
